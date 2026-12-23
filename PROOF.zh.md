@@ -127,6 +127,8 @@
 
 ### 5.5 取到 66 的样子
 
+![边长 7 切成 66 块，炸开的样子](images/side-7.png)
+
 4 号 1 块、3 号 5 块、2 号 12 块、1 号 48 块：1+5+12+48 = 66。这里 k=5、t=7，2 号正好 19−7 = 12 块。坐标在 [`data/cuts/n7.json`](data/cuts/n7.json)。这样的切法由 George Sicherman 在 2014 年找到。
 
 [`verify/hand7_corners.py`](verify/hand7_corners.py) 用真实的格子核对了上面的对应关系，并枚举了 3 号块的全部摆法，每一种都与上面的结论一致。

@@ -137,6 +137,8 @@ So every cutting has at least 66 cubes. ∎
 
 ### 5.5 A cutting into 66 cubes
 
+![A 7×7×7 cube cut into 66 cubes, pulled apart](images/side-7.png)
+
 One 4-cube, five 3-cubes, twelve 2-cubes and 48 unit cubes: $1+5+12+48=66$. Here $k=5$ and $t=7$, and there are exactly $19-7=12$ 2-cubes. The coordinates are in [`data/cuts/n7.json`](data/cuts/n7.json). George Sicherman found a cutting with these numbers in 2014.
 
 [`verify/hand7_corners.py`](verify/hand7_corners.py) checks the facts above on actual cells and enumerates all placements of the 3-cubes.
