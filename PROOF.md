@@ -84,11 +84,15 @@ A cube has 8 corners, 12 edges, 6 square faces and 1 body. These are also **27 p
 
 In this way every 3-cube and every 2-cube corresponds to one face, given by the red cell that it covers.
 
-**Fact 1.** *The faces of two disjoint 3-cubes have no common corner.* Suppose they have one. In each direction, the two 3-cubes are then at the same end or at least one of them is in the middle. In both cases their intervals overlap (1–3 and 3–5 share 3, and 3–5 and 5–7 share 5). So the cubes overlap.
+**Fact 1.** The faces of two disjoint 3-cubes have no common corner.
+
+*Proof.* Suppose they have one. In each direction, the two 3-cubes are then at the same end or at least one of them is in the middle. In both cases their intervals overlap (1–3 and 3–5 share 3, and 3–5 and 5–7 share 5). So the cubes overlap. ∎
 
 Call a face **tiled** if its corners are partitioned by the faces of some of the 3-cubes that lie inside it.
 
-**Fact 2.** *If the face $R$ is tiled, no 2-cube covers the red cell of $R$.* Suppose a 2-cube does. In each direction where $R$ is in the middle, the 2-cube occupies 3–4 or 4–5, so it leans to the low or to the high end. Choose the corner $e$ of $R$ to which it leans in all these directions. This $e$ belongs to the face $Q$ of some 3-cube, with $Q$ inside $R$. In each direction:
+**Fact 2.** If the face $R$ is tiled, no 2-cube covers the red cell of $R$.
+
+*Proof.* Suppose a 2-cube does. In each direction where $R$ is in the middle, the 2-cube occupies 3–4 or 4–5, so it leans to the low or to the high end. Choose the corner $e$ of $R$ to which it leans in all these directions. This $e$ belongs to the face $Q$ of some 3-cube, with $Q$ inside $R$. In each direction:
 
 - $R$ is at one end: then $Q$ is at the same end, and the intervals overlap.
 - $R$ and $Q$ are both in the middle: the 3-cube occupies 3–5, which meets both 3–4 and 4–5.
