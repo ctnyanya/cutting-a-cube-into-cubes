@@ -106,7 +106,7 @@ Let $k$ be the number of 3-cubes and $t$ the number of tiled faces. The face of 
 
 The savings are at most $26k+7(27-t)$. We need this to be at most 277, that is $7t\ge26k-88$. By Fact 1 the faces of the 3-cubes use different corners, so $k\le8$.
 
-- **$k\le3$:** $26k\le78<88$.
+- **$k\le3$:** $26k\le78\lt88$.
 - **$k=4$:** $t\ge4$, and $28\ge16$.
 - **$k=5$:** we need $t\ge6$, one tiled face besides the five faces themselves.
   - If all 8 corners are used, the whole cube is tiled.
@@ -159,7 +159,7 @@ Since the greatest common divisor is 1, the lemma applies to every prime divisor
 
 ### 6.2 Why weights prove a lower bound
 
-Give every cell an integer weight such that **every admissible $s$-cube covers a total weight of at least $D(s^3-1)$**, where $D$ is a fixed positive integer. The total weight $W$ of all cells is fixed, so the savings are at most $W/D$. If $W<D(n^3-m+1)$, every cutting has at least $m$ cubes.
+Give every cell an integer weight such that **every admissible $s$-cube covers a total weight of at least $D(s^3-1)$**, where $D$ is a fixed positive integer. The total weight $W$ of all cells is fixed, so the savings are at most $W/D$. If $W\lt D(n^3-m+1)$, every cutting has at least $m$ cubes.
 
 The condition includes unit cubes, which save 0, so a cell that may be a unit cube cannot have negative weight. Negative weights occur only on cells for which an earlier lemma has excluded a unit cube.
 
