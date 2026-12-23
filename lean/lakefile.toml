@@ -1,0 +1,18 @@
+name = "CubeCut"
+defaultTargets = ["CubeCut"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "CubeCut"
+roots = [
+  "Defs", "Straight", "Grid", "Eight", "Checker", "Transfer",
+  "Cert2", "Cert3", "Cert4", "Cert5", "Cert6", "Cert7", "Cert8", "Cert9", "Cert9p1",
+  "Cert9p2", "Cert10", "Cert10p1", "Cert10p2", "Cert10p3", "Cert11", "Cert11p1", "Cert11p2", "Cert11p3",
+  "Cert12", "Cert12p1", "Cert12p2", "Cert12p3", "Cert12p4", "Cert12p5", "Cert12p6",
+  "Cert13", "Cert13p1", "Cert13p2", "Cert13p3", "Cert13p4", "Cert13p5", "Cert13p6", "Cert13p7", "Cert13p8", "Cert13p9", "Cert13p10", "Cert13p11", "Cert13p12",
+  "Final", "FinalBig", "Final13", "Check", "CheckBig", "Check13",
+]
